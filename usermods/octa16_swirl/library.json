@@ -1,0 +1,5 @@
+{
+  "name": "octa16_swirl",
+  "version": "0.1.0",
+  "build": { "libArchive": false }
+}

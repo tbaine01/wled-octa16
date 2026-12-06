@@ -1,0 +1,23 @@
+WLED OCTA V0.1 LOGICAL MAP
+==========================
+Canvas: 16 x 50 = 800 pixels
+
+Master / Brainboard A
+  String  1 = logical column  1 = pixels   0- 49
+  String  2 = logical column  2 = pixels  50- 99
+  String  3 = logical column  3 = pixels 100-149
+  String  4 = logical column  4 = pixels 150-199
+  String  5 = logical column  5 = pixels 200-249
+  String  6 = logical column  6 = pixels 250-299
+  String  7 = logical column  7 = pixels 300-349
+  String  8 = logical column  8 = pixels 350-399
+
+Receiver / Brainboard B
+  String  9 = logical column  9 = pixels 400-449
+  String 10 = logical column 10 = pixels 450-499
+  String 11 = logical column 11 = pixels 500-549
+  String 12 = logical column 12 = pixels 550-599
+  String 13 = logical column 13 = pixels 600-649
+  String 14 = logical column 14 = pixels 650-699
+  String 15 = logical column 15 = pixels 700-749
+  String 16 = logical column 16 = pixels 750-799
