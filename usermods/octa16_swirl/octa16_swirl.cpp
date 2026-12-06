@@ -73,6 +73,9 @@ public:
     strip.addEffect(255, &mode_octa16_swirl, _data_FX_MODE_OCTA16_SWIRL);
   }
 
+  // WLED 16 requires loop(); the effect does all its work in the renderer.
+  void loop() override {}
+
   uint16_t getId() override {
     // Temporary PoC ID. This is intentionally local to this experimental build.
     return 0x7A16;
